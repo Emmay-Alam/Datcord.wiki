@@ -1,8 +1,6 @@
 Welcome to the Datcord wiki!
 
-# Datcord Proposal
-
-Datcord Heroku (_coming soon!_)
+# Table of Contents
 
 + [MVP List]()
 + Schema (_coming soon!_)
