@@ -29,3 +29,20 @@
 * index on `name`
 * index on `owner_id`
 * `owner_id` references `users`
+
+***
+
+### `channels`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null, indexed              |
+| `private`    | boolean   | not null                       |
+| `server_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `name`
+* index on `server_id`
+* `server_id` references `servers`
