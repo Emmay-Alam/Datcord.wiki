@@ -46,3 +46,37 @@
 * index on `name`
 * index on `server_id`
 * `server_id` references `servers`
+
+***
+
+### `server_members`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `server_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `user_id`
+* index on `server_id`
+* `user_id` references `users`
+* `server_id` references `servers`
+
+***
+
+### `channel_members`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `channel_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `user_id`
+* index on `channel_id`
+* `user_id` references `users`
+* `channel_id` references `channel`
