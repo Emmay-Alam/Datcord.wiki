@@ -80,3 +80,16 @@
 * index on `channel_id`
 * `user_id` references `users`
 * `channel_id` references `channels`
+
+***
+
+### `messages`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | text      | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `channel_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
