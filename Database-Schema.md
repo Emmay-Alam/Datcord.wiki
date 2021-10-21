@@ -13,3 +13,19 @@
 * index on `email`, `unique: true`
 * index on `username`, `unique: true`
 * index on `session_token`, `unique: true`
+
+***
+
+### `servers`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null, indexed              |
+| `owner_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `name`
+* index on `owner_id`
+* `owner_id` references `users`
