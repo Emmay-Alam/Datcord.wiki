@@ -79,4 +79,4 @@
 * index on `user_id`
 * index on `channel_id`
 * `user_id` references `users`
-* `channel_id` references `channel`
+* `channel_id` references `channels`
