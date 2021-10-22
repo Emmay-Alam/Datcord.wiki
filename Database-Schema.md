@@ -5,6 +5,7 @@
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
 | `username`        | string    | not null, indexed, unique |
+| `tag`             | integer   | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -13,6 +14,21 @@
 * index on `email`, `unique: true`
 * index on `username`, `unique: true`
 * index on `session_token`, `unique: true`
+
+***
+
+### `friends`
+
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `friend1_id` | integer   | not null, indexed, foreign key |
+| `friend2_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `friend1_id` and `friend2_id` references `users`
+* index on `[friend1_id, friend2_id]`
 
 ***
 
@@ -38,7 +54,6 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `name`       | string    | not null, indexed              |
-| `private`    | boolean   | not null                       |
 | `server_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
