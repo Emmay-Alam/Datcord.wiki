@@ -57,13 +57,36 @@
     messages: {
       1: {
           id: 1,
-          body: "a rice ball is a sandwich"
+          body: "a rice ball is a sandwich",
           userId: 1,
-          messageType: "DM",
-          messageId: 1
+          messageType: "dm",
+          messageId: 1,
+          createdAt: "2021-10-22T07:45:19Z",
+          updatedAt: "2021-10-22T07:45:19Z"
       },
       2: {
+          id: 2,
+          body: "yall can feel free to come over to my place",
+          userId: 3,
+          messageType: "channel",
+          messageId: 1,
+          createdAt: "2021-10-22T07:45:19Z",
+          updatedAt: "2021-10-22T07:45:19Z"
       }
     }
+  },
+  ui: {
+       loading: false,
+       modal: false,
+  },
+  session: {
+            currentUserId: 2
+  },
+  errors: {
+           signUp: ["Username or password cannot be blank."],
+           signUp: ["Password is too short, must be at least 8 characters."],
+           login: ["Incorrect password or username."],
+           server: ["Server name cannot be blank."]
   }
+}
 ```
