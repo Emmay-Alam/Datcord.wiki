@@ -6,7 +6,7 @@ Datcord Heroku (_coming soon!_)
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
++ [Sample State](Sample-State)
 + [Backend Routes](Backend-Routes)
 + [Frontend Routes and Component Hierarchy](Frontend-Routes-and-Component-Hierarchy)
-+ [Sample State](Sample-State)
 + Wireframes (_coming soon!_)
