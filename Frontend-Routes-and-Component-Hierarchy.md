@@ -2,11 +2,13 @@
 
 * Root
   * App
-    * ServerContainer
-      * ServerIndex
-        * Server
+    * `ServerContainer`
+      * `ServerIndex`
+        * `Server`
       * `NewServerComponent`
     * [Main Content]
+    * `SettingsContainer`
+      * `SettingsComponent`
 
 ## Frontend Routes
 
