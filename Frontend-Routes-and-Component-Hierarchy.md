@@ -8,6 +8,8 @@
       * `NewServerComponent`
     * [Main Content]
 
+## Frontend Routes
+
 ### If not logged in:
 
 * `/`
