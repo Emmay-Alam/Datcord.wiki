@@ -1,6 +1,6 @@
 Welcome to the Datcord wiki!
 
-Datcord Heroku (_coming soon!_)
+[Datcord Live Link]()
 
 # Table of Contents
 
@@ -9,4 +9,3 @@ Datcord Heroku (_coming soon!_)
 + [Sample State](Sample-State)
 + [Backend Routes](Backend-Routes)
 + [Frontend Routes and Component Hierarchy](Frontend-Routes-and-Component-Hierarchy)
-+ Wireframes (_coming soon!_)
