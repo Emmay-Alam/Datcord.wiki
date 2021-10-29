@@ -23,13 +23,11 @@
           id: 1,
           name: "One Brain One Cohort",
           ownerId: 1,
-          (memebershipId?)
       },
       2: {
           id: 2,
           name: "True Study Buddies Come to FL",
-          ownerId: 2,
-          (membershipId?)
+          ownerId: 2
       }
     },
     channels: {
@@ -44,7 +42,7 @@
           serverId: 2
       }
     },
-    direct_messages: {
+    directMessages: {
       1: {
           id: 1,
           name: "AAAA"
